@@ -9,6 +9,10 @@
 #!date=2024-12-20 12:00:00
 
 [Rule]
+# Reloc虚拟定位
+DOMAIN, gs-loc.apple.com, REJECT
+DOMAIN, gs-loc-cn.apple.com, REJECT
+
 # 防止Telegram转圈
 IP-CIDR,95.161.76.100/31,REJECT-NO-DROP,no-resolve
 
