@@ -9,6 +9,8 @@
 #!date=2024-12-20 12:00:00
 
 [Rule]
+# 防止Telegram转圈
+IP-CIDR,95.161.76.100/31,REJECT-NO-DROP,no-resolve
 
 # 屏蔽证书验证
 # Apple OCSP
