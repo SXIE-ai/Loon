@@ -9,6 +9,32 @@
 #!date=2024-12-20 12:00:00
 
 [Rule]
+
+# 屏蔽证书验证
+# Apple OCSP
+DOMAIN,ocsp.apple.com,REJECT
+DOMAIN,ocsp2.apple.com,REJECT
+# Apple Validation
+DOMAIN,valid.apple.com,REJECT
+DOMAIN,ppq.apple.com,REJECT
+DOMAIN,ppq-ext.v.aaplimg.com,REJECT
+# Apple CRL
+DOMAIN,crl.apple.com,REJECT
+DOMAIN,certs.apple.com,REJECT
+# DigiCert
+DOMAIN,ocsp.digicert.com,REJECT
+DOMAIN,ocsp.digicert.cn,REJECT
+DOMAIN,crl3.digicert.com,REJECT
+DOMAIN,crl4.digicert.com,REJECT
+# Entrust
+DOMAIN,ocsp.entrust.net,REJECT
+DOMAIN,crl.entrust.net,REJECT
+# Sectigo / USERTrust
+DOMAIN,ocsp.sectigo.com,REJECT
+DOMAIN,crl.sectigo.com,REJECT
+DOMAIN,ocsp.usertrust.com,REJECT
+DOMAIN,crl.usertrust.com,REJECT
+
 # javDB开屏广告
 ^https?:\/\/tp\.cmastd\.com\/.*\/ads\/.* url reject-img
 # QQ 音乐开屏 / 资源
@@ -44,7 +70,6 @@ DOMAIN,us.l.qq.com,REJECT
 DOMAIN,tangram.e.qq.com,REJECT
 DOMAIN,xs.gdt.qq.com,REJECT
 # 广告平台后缀
-
 DOMAIN-SUFFIX,v.gdt.qq.com,REJECT
 DOMAIN-SUFFIX,e.qq.com,REJECT
 DOMAIN-SUFFIX,rqd.qq.com,REJECT
@@ -68,19 +93,12 @@ DOMAIN,antifraud.cup.com.cn,REJECT
 DOMAIN-SUFFIX,cfhc.citic,REJECT
 URL-REGEX,^https?://.*wealthplaza.*\.cfhc\.citic/.*,REJECT
 
-# 建设银行绕过vpn
-DOMAIN,yunbusiness.ccb.com,REJECT
 # 盯盯拍
 DOMAIN,appgw.ddpai.com,REJECT
 
 [Rewrite]
-
-# =========================
-# 腾讯系广告 / 统计 / 启动页
-# =========================
-
+# 腾讯视频 vmind 广告接口（diff/get），用于广告策略下发
 ^https?:\/\/vv\.video\.qq\.com\/(diff|get)vmind reject-dict
-# ↑ 腾讯视频 vmind 广告接口（diff/get），用于广告策略下发
 
 # QQ / 腾讯系行为追踪统计（通用埋点）
 ^https?:\/\/btrace\.qq\.com reject-200
@@ -130,11 +148,7 @@ DOMAIN,appgw.ddpai.com,REJECT
 # 腾讯 Bingo / 视频广告数据接口
 ^https?://bk\.bingo\.qq\.com/bk/crx/data/videoAd.*$ reject-dict
 
-
-# =========================
 # 银行类 App 启动页 / 推荐广告
-# =========================
-
 # 中信银行 App 首页广告数据（NMBFOServer）
 ^https?:\/\/wap\.bank\.ecitic\.com:6443\/NMBFOServer\/cbframework\.do\?act=CUBEPAGEDATA reject-200
 
@@ -153,11 +167,7 @@ DOMAIN,appgw.ddpai.com,REJECT
 # 招商银行 App 广告位投放接口
 ^https?:\/\/intellicc\.bcs\.cmbchina\.com\/Edge\/api\/mlife\.intelli\.adrender\.api\.AdWork\/getAdsBySlotId reject-dict
 
-
-# =========================
-# 快递类 App 广告 / 推荐
-# =========================
-
+# 快递类
 # 中通快递 Apollo 配置（含广告/推荐）
 ^https?:\/\/hdgateway\.zto\.com\/getApolloConfig reject-dict
 
@@ -173,18 +183,16 @@ DOMAIN,appgw.ddpai.com,REJECT
 
 
 [Script]
-# 腾讯视频移除广告
-
-
-
-
 
 
 
 [MitM]
+hostname = ocsp.apple.com, ocsp2.apple.com, valid.apple.com, wap.bank.ecitic.com, imcs.citicbank.com, mbasecc.bas.cmbchina.com, intellicc.bcs.cmbchina.com, btrace.qq.com, api2.helper.qq.com, *.beacon.qq.com, mi.gdt.qq.com, lives.l.qq.com, imgcache.qq.com, mtteve.beacon.qq.com, vv.video.qq.com, qt.qq.com, 3gimg.qq.com, y.gtimg.cn, splashqqlive.gtimg.com, qzonestyle.gtimg.cn, discuz.gtimg.cn, bla.gtimg.com, mmgr.gtimg.com, bk.bingo.qq.com
 
-hostname = wap.bank.ecitic.com,imcs.citicbank.com,mbasecc.bas.cmbchina.com,intellicc.bcs.cmbchina.com,btrace.qq.com,api2.helper.qq.com,*.beacon.qq.com,mi.gdt.qq.com,lives.l.qq.com,imgcache.qq.com,mtteve.beacon.qq.com,vv.video.qq.com,qt.qq.com,3gimg.qq.com,y.gtimg.cn,splashqqlive.gtimg.com,qzonestyle.gtimg.cn,discuz.gtimg.cn,bla.gtimg.com,mmgr.gtimg.com,bk.bingo.qq.com
-
+# ===== 屏蔽证书验证 =====
+# ocsp.apple.com
+# ocsp2.apple.com
+# valid.apple.com
 # ===== 中信银行 =====
 # hostname = wap.bank.ecitic.com,
 # imcs.citicbank.com,
