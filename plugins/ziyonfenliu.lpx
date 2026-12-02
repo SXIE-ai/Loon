@@ -7,55 +7,63 @@
 #!tag=分流
 #!loon_version=3.4.0(962)
 
+
 [Rule]
-# emby分流
-host-suffix,caop.zzm.li,规则时延优选
-
-# CF 优选直连
-DOMAIN-SUFFIX, ccwu.cc, direct
-DOMAIN-SUFFIX, 090227.xyz, direct
-DOMAIN-SUFFIX, ipapi.is, direct
-DOMAIN-SUFFIX, hidns.VIP, direct
-
-# App Store 代理
-# 下载 CDN（核心）
-DOMAIN-SUFFIX, mzstatic.com, 规则时延优选
-DOMAIN-SUFFIX, itunes.apple.com, 规则时延优选
-
-
-# QQ音乐下载
-DOMAIN-SUFFIX, stream.qqmusic.qq.com, 规则时延优选
-DOMAIN-SUFFIX, aqqmusic.tc.qq.com, 规则时延优选
-DOMAIN-SUFFIX, amobile.music.tc.qq.com,规则时延优选
-# QQ音乐显示听歌时长
-DOMAIN,stat.y.qq.com,direct
-DOMAIN,stat6.y.qq.com,direct
-
-# 字节系直连 豆包
-DOMAIN,downloaddispatch.itunes.apple.com,direct
-
-# 微信直连
-DOMAIN,dns.weixin.qq.com,direct
-DOMAIN,dns.weixin.qq.com.cn,direct
-
-# 开启专用代理
-#DOMAIN,mask.icloud.com,终极清单
-#DOMAIN,mask-h2.icloud.com,终极清单
-
-# 系统更新下载
-DOMAIN-SUFFIX, updates.cdn-apple.com,  规则时延优选
-
+# 涩涩
 # pear2 下载/订阅分发
 DOMAIN-SUFFIX, pear2.cc,规则时延优选
-
 # javdb下载
 DOMAIN-SUFFIX, 029xxj.com,规则时延优选
-
 # INS AV 下载
 DOMAIN-SUFFIX,ut.lnh7.com,规则时延优选
-
-
-
-
 # xx9.com下载
-host,tigerscos.babeshop.xyz,规则时延优选
+DOMAIN,tigerscos.babeshop.xyz,规则时延优选
+# 黄果短剧
+DOMAIN-SUFFIX,qnlycc.cn,规则时延优选
+# MissAV下载
+DOMAIN-SUFFIX,surrit.com,规则时延优选
+# AV01下载
+DOMAIN-SUFFIX,iw01.xyz,规则时延优选
+# AVDB下载
+DOMAIN-SUFFIX,helvid.com,规则时延优选
+# 糖心下载
+DOMAIN-SUFFIX,srslpoh.cn,规则时延优选
+DOMAIN-SUFFIX,d22i72z1otaemb.cloudfront.net,规则时延优选
+# INSAV下载
+DOMAIN,46e9nz.mfpt8g.com,规则时延优选
+DOMAIN,static.worldstatic.com,规则时延优选
+
+# 代理
+# GitHub下载
+DOMAIN-SUFFIX,release-assets.githubusercontent.com,规则时延优选
+# QQ音乐下载
+DOMAIN-SUFFIX,stream.qqmusic.qq.com,规则时延优选
+DOMAIN-SUFFIX,aqqmusic.tc.qq.com,规则时延优选
+DOMAIN-SUFFIX,amobile.music.tc.qq.com,规则时延优选
+# App Store下载
+DOMAIN-SUFFIX,mzstatic.com,规则时延优选
+DOMAIN-SUFFIX,itunes.apple.com,规则时延优选
+
+# 直连
+# 放行QQ音乐统计直连
+DOMAIN-SUFFIX,stat.y.qq.com,DIRECT
+# OpenRouterAI聚合
+DOMAIN-SUFFIX,openrouter.ai,DIRECT
+# 豆包直连
+DOMAIN,downloaddispatch.itunes.apple.com,DIRECT
+# 网上国网
+DOMAIN-SUFFIX,sgcc.com.cn,DIRECT
+# 人机验证
+DOMAIN-SUFFIX,challenges.cloudflare.com,DIRECT
+# CF优选直连
+DOMAIN-SUFFIX,ccwu.cc,DIRECT
+DOMAIN-SUFFIX,090227.xyz,DIRECT
+DOMAIN-SUFFIX,ipapi.is,DIRECT
+DOMAIN-SUFFIX,hidns.vip,DIRECT
+DOMAIN-SUFFIX,ns.psb.kdns.fr,DIRECT
+
+
+
+
+
+
