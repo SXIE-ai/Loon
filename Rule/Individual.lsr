@@ -1,0 +1,48 @@
+
+
+
+
+[Rule]
+# 涩涩
+# 黄果短剧
+HOST-SUFFIX,qnlycc.cn,规则时延优选
+# MissAV下载
+HOST-SUFFIX,surrit.com,规则时延优选
+# AV01下载
+HOST-SUFFIX,iw01.xyz,规则时延优选
+# AVDB下载
+HOST-SUFFIX,helvid.com,规则时延优选
+# 糖心下载
+HOST-SUFFIX,srslpoh.cn,规则时延优选
+HOST-SUFFIX,d22i72z1otaemb.cloudfront.net,规则时延优选
+# INSAV下载
+HOST,46e9nz.mfpt8g.com,规则时延优选
+HOST,static.worldstatic.com,规则时延优选
+# 代理
+# GitHub下载
+HOST-SUFFIX,release-assets.githubusercontent.com,规则时延优选
+# QQ音乐下载
+HOST-SUFFIX,stream.qqmusic.qq.com,规则时延优选
+HOST-SUFFIX,aqqmusic.tc.qq.com,规则时延优选
+HOST-SUFFIX,amobile.music.tc.qq.com,规则时延优选
+# App Store下载
+HOST-SUFFIX,mzstatic.com,规则时延优选
+HOST-SUFFIX,itunes.apple.com,规则时延优选
+# 直连
+# 放行QQ音乐统计直连
+HOST-SUFFIX,stat.y.qq.com,DIRECT
+# OpenRouterAI聚合
+HOST-SUFFIX,openrouter.ai,DIRECT
+# 豆包直连
+HOST,downloaddispatch.itunes.apple.com,DIRECT
+# 网上国网
+HOST-SUFFIX,sgcc.com.cn,DIRECT
+# 人机验证
+HOST-SUFFIX,challenges.cloudflare.com,DIRECT
+# CF优选直连
+HOST-SUFFIX,ccwu.cc,DIRECT
+HOST-SUFFIX,090227.xyz,DIRECT
+HOST-SUFFIX,ipapi.is,DIRECT
+HOST-SUFFIX,hidns.vip,DIRECT
+HOST-SUFFIX,ns.psb.kdns.fr,DIRECT
+
