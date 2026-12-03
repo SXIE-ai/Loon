@@ -1,6 +1,6 @@
 #!name = Token 抓取合集
 #!desc = 统一管理多个服务的 Token 抓取与定时签到
-#!author = 你的名字
+#!author = XIE-ai[https://github.com/SXIE-ai]
 #!homepage = https://github.com/SXIE-ai/Loon
 #!icon = https://raw.githubusercontent.com/SXIE-ai/Loon/main/icon.png
 #!source = 
@@ -13,13 +13,17 @@
 
 [Argument]
 DNSForge_Token = switch,true,tag=DNSForge 抓取Token
+zglt = switch,true,tag=中国联通 抓取Token
+wapj = switch,true,tag=吾爱 抓取Token
 
 
 [Script]
 response if ${url} ~= /^https:\/\/adguardhome\.lv10\.ren\/api\/v1\/auth\/(login|refresh)/ then script("...") with enable=${DNSForge_Token}, tag="DNSForge 抓取 Token", requires_body=true
-
+response if ${url} ~= /^https?:\/\/activity\.10010\.com\// then script("https://gist.githubusercontent.com/Todd-Zhangt/3a1e51b2bd11445617c3a1dd2241a529/raw/unicom_signin.js") with enable=${zglt}, tag="联通 抓取 Token", requires_body=true, timeout=300
+response if ${url} ~= /^https:\/\/www\.52pojie\.cn\/home\.php\?/ then script("https://raw.githubusercontent.com/Yuheng0101/X/main/Tasks/52pojie.js") with enable=${wapj}, tag="吾爱 抓取 Cookie", requires_body=true, timeout=300
+request if ${url} ~= /^https:\/\/personal-act\.wps\.cn\/activity-rubik\/activity\/page_info/i then script("https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/wps/wps.cookie.js") with enable=${wps}, tag="WPS Cookie", img_url="https://raw.githubusercontent.com/MaYIHEI/pin/refs/heads/main/app/wps.png"
 
 
 
 [Mitm]
-hostname = adguardhome.lv10.ren
+hostname = adguardhome.lv10.ren, activity.10010.com, 52pojie.cn, personal-act.wps.cn
