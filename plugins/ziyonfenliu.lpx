@@ -1,9 +1,9 @@
 #!name=自用分流
 #!desc=分流
-#!author=@SXIE-ai
+#!author=SXIE-ai[https://github.com/SXIE-ai]
 #!homepage=https://github.com/SXIE-ai/Loon/tree/main
-#!date=2026-6-22
-#!icon= https://raw.githubusercontent.com/SXIE-ai/Quantumult-X/refs/heads/main/plugins/icon/fenliu.PNG
+#!date=2026-12-3
+#!icon= https://raw.githubusercontent.com/SXIE-ai/Loon/refs/heads/main/icon/fenliu.PNG
 #!tag=分流
 #!loon_version=3.4.0(962)
 
