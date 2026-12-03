@@ -3,17 +3,16 @@
 #!author = XIE-ai[https://github.com/SXIE-ai]
 #!homepage = https://github.com/SXIE-ai/Loon
 #!icon = https://raw.githubusercontent.com/SXIE-ai/Loon/main/icon.png
-#!system_version = 15
 #!loon_version = 3.5.1(983)
 #!date = 2026-12-03
-#!tag = 工具,签到,Token
+#!tag = 工具,Token
 #!type = normal
 
 [Argument]
 DNSForge_Token = switch,true,tag=DNSForge 抓取Token
 zglt = switch,true,tag=中国联通 抓取Token
-wapj = switch,true,tag=吾爱 抓取Token
-wps = switch,true,tag=WPS 抓取 Token
+wapj = switch,true,tag=吾爱破解 抓取Token
+wps = switch,true,tag=WPS 抓取Token
 
 [Script]
 response if ${url} ~= /^https:\/\/adguardhome\.lv10\.ren\/api\/v1\/auth\/(login|refresh)/ then script("https://raw.githubusercontent.com/SXIE-ai/Loon/refs/heads/main/Tool/DNSForge.js") with enable=${DNSForge_Token}, tag="DNSForge 抓取 Token", requires_body=true
