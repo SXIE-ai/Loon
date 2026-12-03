@@ -50,11 +50,14 @@
 {"name": "xunlei",
   "url": "https://raw.githubusercontent.com/SXIE-ai/Loon/refs/heads/main/plugins/icon/icons/xunlei.PNG"},
 
-  {"name": "Telegram",
+{"name": "Telegram",
   "url": "https://raw.githubusercontent.com/SXIE-ai/Loon/refs/heads/main/plugins/icon/icons/Telegram.PNG"},
 
-  {"name": "AppRaven",
+{"name": "AppRaven",
   "url": "https://raw.githubusercontent.com/SXIE-ai/Loon/main/plugins/icon/icons/AppRaven.png"},
+
+{"name": "fenliu",
+  "url": "https://raw.githubusercontent.com/SXIE-ai/Loon/refs/heads/main/icon/fenliu.PNG"},
 
 
 
