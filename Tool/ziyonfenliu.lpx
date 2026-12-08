@@ -11,38 +11,38 @@
 [Rule]
 # 涩涩
 # pear2 下载/订阅分发
-DOMAIN-SUFFIX, pear2.cc,规则时延优选
+DOMAIN-SUFFIX, pear2.cc,PROXY
 # javdb下载
-DOMAIN-SUFFIX, 029xxj.com,规则时延优选
+DOMAIN-SUFFIX, 029xxj.com,PROXY
 # INS AV 下载
-DOMAIN-SUFFIX,ut.lnh7.com,规则时延优选
+DOMAIN-SUFFIX,ut.lnh7.com,PROXY
 # xx9.com下载
-DOMAIN,tigerscos.babeshop.xyz,规则时延优选
+DOMAIN,tigerscos.babeshop.xyz,PROXY
 # 黄果短剧
-DOMAIN-SUFFIX,qnlycc.cn,规则时延优选
+DOMAIN-SUFFIX,qnlycc.cn,PROXY
 # MissAV下载
-DOMAIN-SUFFIX,surrit.com,规则时延优选
+DOMAIN-SUFFIX,surrit.com,PROXY
 # AV01下载
-DOMAIN-SUFFIX,iw01.xyz,规则时延优选
+DOMAIN-SUFFIX,iw01.xyz,PROXY
 # AVDB下载
-DOMAIN-SUFFIX,helvid.com,规则时延优选
+DOMAIN-SUFFIX,helvid.com,PROXY
 # 糖心下载
-DOMAIN-SUFFIX,srslpoh.cn,规则时延优选
-DOMAIN-SUFFIX,d22i72z1otaemb.cloudfront.net,规则时延优选
+DOMAIN-SUFFIX,srslpoh.cn,PROXY
+DOMAIN-SUFFIX,d22i72z1otaemb.cloudfront.net,PROXY
 # INSAV下载
-DOMAIN,46e9nz.mfpt8g.com,规则时延优选
-DOMAIN,static.worldstatic.com,规则时延优选
+DOMAIN,46e9nz.mfpt8g.com,PROXY
+DOMAIN,static.worldstatic.com,PROXY
 
 # 代理
 # GitHub下载
-DOMAIN-SUFFIX,release-assets.githubusercontent.com,规则时延优选
+DOMAIN-SUFFIX,release-assets.githubusercontent.com,PROXY
 # QQ音乐下载
-DOMAIN-SUFFIX,stream.qqmusic.qq.com,规则时延优选
-DOMAIN-SUFFIX,aqqmusic.tc.qq.com,规则时延优选
-DOMAIN-SUFFIX,amobile.music.tc.qq.com,规则时延优选
+DOMAIN-SUFFIX,stream.qqmusic.qq.com,PROXY
+DOMAIN-SUFFIX,aqqmusic.tc.qq.com,PROXY
+DOMAIN-SUFFIX,amobile.music.tc.qq.com,PROXY
 # App Store下载
-DOMAIN-SUFFIX,mzstatic.com,规则时延优选
-DOMAIN-SUFFIX,itunes.apple.com,规则时延优选
+DOMAIN-SUFFIX,mzstatic.com,PROXY
+DOMAIN-SUFFIX,itunes.apple.com,PROXY
 
 # 直连
 # 放行QQ音乐统计直连
