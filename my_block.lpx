@@ -15,31 +15,6 @@ DOMAIN, gs-loc-cn.apple.com, REJECT
 # 防止Telegram转圈
 IP-CIDR,95.161.76.100/31,REJECT-NO-DROP,no-resolve
 
-# 屏蔽证书验证
-# Apple OCSP
-DOMAIN,ocsp.apple.com,REJECT
-DOMAIN,ocsp2.apple.com,REJECT
-# Apple Validation
-DOMAIN,valid.apple.com,REJECT
-DOMAIN,ppq.apple.com,REJECT
-DOMAIN,ppq-ext.v.aaplimg.com,REJECT
-# Apple CRL
-DOMAIN,crl.apple.com,REJECT
-DOMAIN,certs.apple.com,REJECT
-# DigiCert
-DOMAIN,ocsp.digicert.com,REJECT
-DOMAIN,ocsp.digicert.cn,REJECT
-DOMAIN,crl3.digicert.com,REJECT
-DOMAIN,crl4.digicert.com,REJECT
-# Entrust
-DOMAIN,ocsp.entrust.net,REJECT
-DOMAIN,crl.entrust.net,REJECT
-# Sectigo / USERTrust
-DOMAIN,ocsp.sectigo.com,REJECT
-DOMAIN,crl.sectigo.com,REJECT
-DOMAIN,ocsp.usertrust.com,REJECT
-DOMAIN,crl.usertrust.com,REJECT
-
 # javDB开屏广告
 ^https?:\/\/tp\.cmastd\.com\/.*\/ads\/.* url reject-img
 # QQ 音乐开屏 / 资源
@@ -192,12 +167,8 @@ DOMAIN,appgw.ddpai.com,REJECT
 
 
 [MitM]
-hostname = ocsp.apple.com, ocsp2.apple.com, valid.apple.com, wap.bank.ecitic.com, imcs.citicbank.com, mbasecc.bas.cmbchina.com, intellicc.bcs.cmbchina.com, btrace.qq.com, api2.helper.qq.com, *.beacon.qq.com, mi.gdt.qq.com, lives.l.qq.com, imgcache.qq.com, mtteve.beacon.qq.com, vv.video.qq.com, qt.qq.com, 3gimg.qq.com, y.gtimg.cn, splashqqlive.gtimg.com, qzonestyle.gtimg.cn, discuz.gtimg.cn, bla.gtimg.com, mmgr.gtimg.com, bk.bingo.qq.com
+hostname = wap.bank.ecitic.com, imcs.citicbank.com, mbasecc.bas.cmbchina.com, intellicc.bcs.cmbchina.com, btrace.qq.com, api2.helper.qq.com, *.beacon.qq.com, mi.gdt.qq.com, lives.l.qq.com, imgcache.qq.com, mtteve.beacon.qq.com, vv.video.qq.com, qt.qq.com, 3gimg.qq.com, y.gtimg.cn, splashqqlive.gtimg.com, qzonestyle.gtimg.cn, discuz.gtimg.cn, bla.gtimg.com, mmgr.gtimg.com, bk.bingo.qq.com
 
-# ===== 屏蔽证书验证 =====
-# ocsp.apple.com
-# ocsp2.apple.com
-# valid.apple.com
 # ===== 中信银行 =====
 # hostname = wap.bank.ecitic.com,
 # imcs.citicbank.com,
