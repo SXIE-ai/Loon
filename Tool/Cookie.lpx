@@ -2,7 +2,7 @@
 #!desc = 统一管理多个服务的 Token 抓取与定时签到
 #!author = XIE-ai[https://github.com/SXIE-ai]
 #!homepage = https://github.com/SXIE-ai/Loon
-#!icon = https://raw.githubusercontent.com/SXIE-ai/Loon/main/icon.png
+#!icon = https://raw.githubusercontent.com/SXIE-ai/Loon/refs/heads/main/icon/Token.PNG
 #!loon_version = 3.5.1(983)
 #!date = 2026-12-03
 #!tag = 工具,Token
