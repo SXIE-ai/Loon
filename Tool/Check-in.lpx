@@ -37,8 +37,5 @@ cron "35 8 * * *" then script("https://gist.githubusercontent.com/Todd-Zhangt/3a
 cron "0 9 * * *" then script("https://raw.githubusercontent.com/Yuheng0101/X/main/Tasks/52pojie.js") with enable=${wapj}, tag="吾爱破解签到", timeout=600
 
 
-http-request ^https:\/\/api\.pingmeapp\.net\/app\/queryBalanceAndBonus script-path=https://luckyday.kdns.fr/refs/heads/main/Script%20/Tasks/PingMe.js, timeout=300, enable={arg3}, tag=PingMe (token）
-http-request ^https:\/\/api\.wetalkapp\.com\/app\/queryBalanceAndBonus script-path=https://luckyday.kdns.fr/refs/heads/main/Script%20/Tasks/WeTalk.js, timeout=300, enable={arg4}, tag=WeTalk（token）
 
-[Mitm]
-hostname = api.pingmeapp.net, api.wetalkapp.com
+
