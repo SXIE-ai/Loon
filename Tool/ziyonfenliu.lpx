@@ -45,6 +45,9 @@ DOMAIN-SUFFIX,mzstatic.com,PROXY
 DOMAIN-SUFFIX,itunes.apple.com,PROXY
 
 # 直连
+# ikuuu
+DOMAIN, ikuuu.pw,DIRECT
+DOMAIN, ikuuu.top, DIRECT
 # 放行QQ音乐统计直连
 DOMAIN-SUFFIX,stat.y.qq.com,DIRECT
 # OpenRouterAI聚合
