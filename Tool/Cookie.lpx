@@ -19,7 +19,7 @@ arg3 = switch,true,tag=【PM】token
 arg4 = switch,true,tag=【WT】token
 
 [Script]
-request if ${url} ~= /^https:\/\/m5(-zb)?\.amap\.com\/ws\/(vip\/marketing-center\/member-card|user\/mileage\/signin\/calendar|member\/growth-value\/auto\/receive)/i then script("https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/amap/amap.js") with enable=${gddt}, tag="高德地图 Cookie", img_url="https://raw.githubusercontent.com/MaYIHEI/pin/refs/heads/main/app/amap.png", requires_body=true
+request if ${url} ~= /^https:\/\/m5(-zb)?\.amap\.com\/ws\/(vip\/marketing-center\/member-card|user\/mileage\/signin\/calendar|member\/growth-value\/auto\/receive)/i then script("https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/amap/amap.js") with enable=${gddt}, tag="高德地图（Token）", img_url="https://raw.githubusercontent.com/MaYIHEI/pin/refs/heads/main/app/amap.png", requires_body=true
 response if ${url} ~= /^https:\/\/adguardhome\.lv10\.ren\/api\/v1\/auth\/(login|refresh)/ then script("https://raw.githubusercontent.com/SXIE-ai/Loon/refs/heads/main/Tool/DNSForge.js") with enable=${DNSForge_Token}, tag="DNSForge（Token）", requires_body=true
 response if ${url} ~= /^https?:\/\/activity\.10010\.com\// then script("https://raw.githubusercontent.com/SXIE-ai/Loon/refs/heads/main/Tool/Unicom.js") with enable=${zglt}, tag="联通（Token）", requires_body=true, timeout=300
 response if ${url} ~= /^https:\/\/www\.52pojie\.cn\/home\.php\?/ then script("https://raw.githubusercontent.com/Yuheng0101/X/main/Tasks/52pojie.js") with enable=${wapj}, tag="吾爱（Token）", requires_body=true, timeout=300
