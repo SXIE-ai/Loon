@@ -34,6 +34,12 @@ DOMAIN,46e9nz.mfpt8g.com,PROXY
 DOMAIN,static.worldstatic.com,PROXY
 
 # 代理
+# 谷歌邮箱
+DOMAIN-SUFFIX, imap.gmail.com, 💻 Ai
+DOMAIN-SUFFIX, google.com, 💻 Ai
+DOMAIN-SUFFIX, googleapis.com, 💻 Ai
+DOMAIN-SUFFIX, gstatic.com, 💻 Ai
+DOMAIN-SUFFIX, googleusercontent.com, 💻 Ai
 # GitHub下载
 DOMAIN-SUFFIX,release-assets.githubusercontent.com,PROXY
 # QQ音乐下载
