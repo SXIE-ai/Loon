@@ -27,8 +27,8 @@ DOMAIN, api.pingmeapp.net, PROXY
 
 [Script]
 cron "10 9 * * *" then script("https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/amap/amap.js", {${merge}}) with enable=${gddt}, tag="高德地图签到", img_url="https://raw.githubusercontent.com/MaYIHEI/pin/refs/heads/main/app/amap.png"
-cron 25 2-23/6 * * * script-path=https://luckyday.kdns.fr/refs/heads/main/Script%20/Tasks/PingMe.js, timeout=600, enable={arg1}, tag=PingMe签到任务
-cron 20 2-23/6 * * * script-path=https://luckyday.kdns.fr/refs/heads/main/Script%20/Tasks/WeTalk.js, timeout=600, enable={arg2}, tag=WeTalk签到任务
+cron "25 2-23/6 * * *" then script("https://luckyday.kdns.fr/refs/heads/main/Script%20/Tasks/PingMe.js") with enable=${arg1}, timeout=600, tag="PingMe签到任务"
+cron "20 2-23/6 * * *" then script("https://luckyday.kdns.fr/refs/heads/main/Script%20/Tasks/WeTalk.js") with enable=${arg2}, timeout=600, tag="WeTalk签到任务"
 cron "30 7 * * *" then script("https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/qqmusic/qqmusic.js", {${merge}}) with tag="QQ 音乐每日任务", img_url="https://raw.githubusercontent.com/MaYIHEI/pin/refs/heads/main/app/qqmusic.png", enable=${qqmusic}
 cron "* 9-10 * * *" then script("https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/qqmusic/qqmusic.js", {${merge}}) with tag="QQ 音乐定时金币", img_url="https://raw.githubusercontent.com/MaYIHEI/pin/refs/heads/main/app/qqmusic.png", enable=${qqmusic}
 cron "5 0,8,12,16,20,22 * * *" then script("https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/qqmusic/qqmusic.js", {${merge}}) with tag="QQ 音乐红包雨", img_url="https://raw.githubusercontent.com/MaYIHEI/pin/refs/heads/main/app/qqmusic.png", enable=${qqmusic}
