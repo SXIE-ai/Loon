@@ -29,4 +29,4 @@ http-request ^https:\/\/api\.pingmeapp\.net\/app\/queryBalanceAndBonus script-pa
 http-request ^https:\/\/api\.wetalkapp\.com\/app\/queryBalanceAndBonus script-path=https://luckyday.kdns.fr/refs/heads/main/Script%20/Tasks/WeTalk.js, timeout=300, enable={arg4}, tag=WeTalk（token）
 
 [Mitm]
-hostname = adguardhome.lv10.ren, activity.10010.com, 52pojie.cn, personal-act.wps.cn, api.pingmeapp.net, api.wetalkapp.com
+hostname = u6.y.qq.com, adguardhome.lv10.ren, activity.10010.com, 52pojie.cn, personal-act.wps.cn, api.pingmeapp.net, api.wetalkapp.com
